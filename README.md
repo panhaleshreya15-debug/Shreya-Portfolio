@@ -34,8 +34,8 @@ A healthcare-domain website developed during my final year of diploma, sponsored
 ## Contact
 
 - **Email:** panhaleshreya15@gmail.com
-- **GitHub:** [Add your GitHub profile link]
-- **LinkedIn:** [Add your LinkedIn profile link]
+- **GitHub:** https://github.com/panhaleshreya15-debug/
+- **LinkedIn:** https://www.linkedin.com/in/shreya-panhale-a8408b3b3/
 
 ## Run Locally
 
